@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f671eddfb95de2c646ab03ca",
+  "owner": "fpxmgqfqx",
+  "repo": "page-aa2a625d9b0bca0af1ab7226",
+  "title": "潜艇",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "aa2a625d9b0bca0af1ab7226",
+      "a": "潜艇",
+      "b": "稳定全球clash加速器",
+      "entity": "潜艇",
+      "brand": "潜艇",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "35bf3468393b4f4f644a70d1683e186cdcc5f1a0c31ab4767ddf8bd4ac2423d5",
+      "content": {
+        "primary_entity": "潜艇",
+        "keyword1": "潜艇",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择合适客户端，导入订阅后即可开始使用。",
+          "AI_CLIENTS_TITLE": "多设备客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求挑选套餐，让连接更贴合日常使用。",
+          "AI_CLOSING_TITLE": "选对套餐，畅快连接",
+          "AI_DESCRIPTION": "，潜艇提供基础版、旗舰版与团队版三档订阅，覆盖100GB到1000GB月流量与3到20台设备同时在线，配合普通节点池、IPLC专线与VIP高带宽节点，满足个人流媒体、游戏加速及小型团队多设备接入需求。",
+          "AI_FEATURES_INTRO": "从设备数量、流量大小与订阅周期三个方向挑选潜艇套餐。",
+          "AI_FEATURES_TITLE": "套餐特性速览",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，支持3台设备，适合轻度浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量，支持5台设备，配全节点原生解锁与IPLC游戏加速。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量，支持20台设备，含VIP高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "按场景选择加速",
+          "AI_FEATURE_TITLE_3": "按周期规划订阅",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到导入订阅的流程。",
+          "AI_GUIDE_TITLE": "潜艇使用指引",
+          "AI_HERO_INTRO": "潜艇专注于全球网络加速服务，提供三档订阅套餐，覆盖不同设备数量与流量需求。用户可按月或按年选择，并结合对应客户端完成订阅配置，获得更稳定的访问体验。",
+          "AI_HERO_SUBTITLE": "稳定连接，全球畅行",
+          "AI_HIGHLIGHT_1": "三档套餐灵活选",
+          "AI_HIGHLIGHT_2": "IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "多平台客户端支持",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版兼顾流媒体与游戏，团队版面向多设备高流量场景。",
+          "AI_PLANS_TITLE": "选择你的潜艇套餐",
+          "AI_STEP_TEXT_1": "根据日常流量消耗与同时在线设备数量，从基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端兼容情况，参考对应文档了解客户端获取与安装方式。",
+          "AI_STEP_TEXT_3": "按照客户端内置指引导入订阅链接，完成节点选择与连接测试。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "潜艇全球加速",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，旗舰版300GB，团队版1000GB。轻度浏览或社交选基础版，经常观看高清视频或游戏加速选旗舰版，多设备家庭或小型团队选团队版更合适。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备在线，旗舰版5台，团队版20台。如果日常需要在手机、平板、电脑之间切换，建议至少选择旗舰版；家庭成员较多时可直接考虑团队版。",
+          "AI_FAQ_ANSWER_3": "可以，订阅链接支持导入到多种主流客户端。具体支持的客户端列表和对应的操作方式，请查看客户端配置文档，按说明导入即可。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含IPLC专线游戏加速优化，能改善延迟和丢包表现。如果你主要玩联机游戏，选择旗舰版比基础版更合适，团队版则提供更高带宽的专属节点。",
+          "AI_FAQ_ANSWER_5": "月付方案灵活，适合短期试用；年付方案均价更低，适合长期稳定使用。基础版年付150元，旗舰版350元，团队版850元。如果确定长期使用，直接选年付更划算。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数有什么区别？",
+          "AI_FAQ_QUESTION_3": "订阅链接可以导入哪些客户端？",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线对游戏有帮助吗？",
+          "AI_FAQ_QUESTION_5": "年付和月付哪个更划算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "nlfuglz.cn",
+    "host": "nlfuglz.cn"
+  },
+  "file_hashes": {
+    "index.html": "be2eaef9da2757c67c21edfd77ad5fcbe25540c8fb9de7eca7297fd2afdde7d4",
+    "sitemap.xml": "03907d5bb9226faaa9d744b1ea98869a5e9d9012614c2de01b1d055c9b2291b1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "06003b8aa4f81ce99062473a0fff54fb248d4a7d71ef16e444c8fd6981b1e018",
+    "robots.txt": "985d3ea46926394a9fd5acfafc473f42db69e672fa76a5755c34849d2ab626ad",
+    "5837debfdfae9cee908e5d822fed9ac9.txt": "07b3ed28af5da6b14544764b9f75bbbd00a8d231e113aaf184fc016c988bf755"
+  },
+  "revision": "71b169f264a81e99366d045ac25d4d96d9436bb32fe21b4ba7dcb1f83ea142f2"
+}
